@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Joy Collection — CHAJOY Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,300&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<a href="https://wa.me/8801713913227?text=Hi!%20I%20want%20to%20order%20from%20CHAJOY" target="_blank" class="fab">
+    <span class="fab-icon">🛍️</span><span>Order Now</span>
+</a>
+
+<nav>
+    <a href="index.html" class="brand">
+        <img src="image_8c6588.jpg" alt="CHAJOY">
+        <span>CHAJOY</span>
+    </a>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="locations.html">Locations</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+    </ul>
+    <div class="nav-right">
+        <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn">🌙 Dark</button>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+    </div>
+</nav>
+
+<!-- MENU HERO -->
+<div style="padding: 130px 6% 60px; background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 60%, var(--green-light) 100%); text-align: center; color: white; position: relative; overflow: hidden;">
+    <div style="position:absolute; top:-80px; right:-60px; width:350px; height:350px; border-radius:50%; background:rgba(255,255,255,0.07);"></div>
+    <div style="position:absolute; bottom:-100px; left:-40px; width:280px; height:280px; border-radius:50%; background:rgba(255,255,255,0.05);"></div>
+    <span class="section-label" style="color:rgba(255,255,255,0.75);">What we serve</span>
+    <h1 style="font-family:'Fraunces',serif; font-size:clamp(3rem,8vw,5.5rem); font-weight:900; letter-spacing:-2px; margin:10px 0 16px; line-height:0.95; position:relative;">The Joy<br><em style="color:var(--yellow);">Collection</em></h1>
+    <p style="opacity:0.85; font-size:1.05rem; position:relative;">Every item is crafted with premium ingredients and a whole lot of love.</p>
+</div>
+
+<!-- FILTERS -->
+<div class="container" style="padding-bottom: 0;">
+    <div class="menu-filters reveal">
+        <button class="filter-btn active" data-filter="all">✦ All Items</button>
+        <button class="filter-btn" data-filter="bestseller">🏆 Best Sellers</button>
+        <button class="filter-btn" data-filter="sundae">🍨 Sundaes</button>
+        <button class="filter-btn" data-filter="tea">🍵 Fruit Teas</button>
+        <button class="filter-btn" data-filter="eggless">🌿 Eggless</button>
+        <button class="filter-btn" data-filter="premium">⭐ Premium</button>
+    </div>
+
+    <!-- SUNDAES -->
+    <div class="menu-category-title reveal">🍨 Sundae Series</div>
+    <div class="menu-grid">
+
+        <div class="menu-card reveal" data-tags="sundae bestseller eggless">
+            <div class="menu-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=600&q=80" class="menu-card-img" alt="Strawberry Sundae">
+                <span class="menu-card-badge">Best Seller</span>
+            </div>
+            <div class="menu-card-body">
+                <h3>Strawberry Sundae</h3>
+                <p>Silky vanilla soft serve crowned with a cascading strawberry drizzle and real fruit pieces.</p>
+                <div class="menu-card-footer">
+                    <span class="menu-price">৳200</span>
+                    <div class="menu-tags">
+                        <span class="menu-tag">Eggless</span>
+                        <span class="menu-tag">Classic</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-card reveal" data-tags="sundae bestseller premium">
+            <div class="menu-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80" class="menu-card-img" alt="Brown Sugar Boba Sundae">
+                <span class="menu-card-badge">Fan Favourite</span>
+            </div>
+            <div class="menu-card-body">
+                <h3>Brown Sugar Boba Sundae</h3>
+                <p>Warm, chewy tapioca pearls coated in caramel brown sugar, topped with cold creamy soft serve.</p>
+                <div class="menu-card-footer">
+                    <span class="menu-price">৳250</span>
+                    <div class="menu-tags">
+                        <span class="menu-tag">Boba</span>
+                        <span class="menu-tag">Premium</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-card reveal" data-tags="sundae eggless">
+            <div class="menu-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=80" class="menu-card-img" alt="Chocolate Fudge Sundae">
+            </div>
+            <div class="menu-card-body">
+                <h3>Chocolate Fudge Sundae</h3>
+                <p>Dark chocolate fudge sauce ribboned through vanilla — rich, decadent, and deeply satisfying.</p>
+                <div class="menu-card-footer">
+                    <span class="menu-price">৳220</span>
+                    <div class="menu-tags">
+                        <span class="menu-tag">Eggless</span>
+                        <span class="menu-tag">Chocolate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-card reveal" data-tags="sundae premium">
+            <div class="menu-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&fit=crop&w=600&q=80" class="menu-card-img" alt="Mango Tango Sundae">
+                <span class="menu-card-badge">New!</span>
+            </div>
+            <div class="menu-card-body">
+                <h3>Mango Tango Sundae</h3>
+                <p>Alphonso mango purée with a hint of chilli salt — sweet, spicy, and totally addictive.</p>
+                <div class="menu-card-footer">
+                    <span class="menu-price">৳240</span>
+                    <div class="menu-tags">
+                        <span class="menu-tag">Seasonal</span>
+                        <span class="menu-tag">Bold</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FRUIT TEAS -->
+    <div class="menu-category-title reveal" style="margin-top:56px;">🍵 Fruit Tea Series</div>
+    <div class="menu-grid">
+
+        <div class="menu-card reveal" data-tags="tea eggless">
+            <div class="menu-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=600&q=80" class="menu-card-img" alt="Blueberry Fruit Tea">
+                <span class="menu-card-badge">Refreshing</span>
+            </div>
+            <div class="menu-card-body">
+                <h3>Blueberry Fruit Tea</h3>
+                <p>Wild blueberry infusion with a natural sweetness and a beautifully deep purple hue.</p>
+                <div class="menu-card-footer">
+                    <span class="menu-price">৳220</span>
+                    <div class="menu-tags">
+                        <span class="menu-tag">Tea</span>
+                        <span class="menu-tag">Fruity</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-card reveal" data-tags="tea eggless bestseller">
+            <div class="menu-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=600&q=80" class="menu-card-img" alt="Lychee Fruit Tea">
+            </div>
+            <div class="menu-card-body">
+                <h3>Lychee Fruit Tea</h3>
+                <p>Delicate floral lychee with a light jasmine tea base — subtly sweet, endlessly drinkable.</p>
+                <div class="menu-card-footer">
+                    <span class="menu-price">৳210</span>
+                    <div class="menu-tags">
+                        <span class="menu-tag">Floral</span>
+                        <span class="menu-tag">Light</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-card reveal" data-tags="tea eggless premium">
+            <div class="menu-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=600&q=80" class="menu-card-img" alt="Passion Fruit Green Tea">
+                <span class="menu-card-badge">New!</span>
+            </div>
+            <div class="menu-card-body">
+                <h3>Passion Fruit Green Tea</h3>
+                <p>Tropical passion fruit with fresh green tea — bright, tangy, and utterly refreshing.</p>
+                <div class="menu-card-footer">
+                    <span class="menu-price">৳230</span>
+                    <div class="menu-tags">
+                        <span class="menu-tag">Tropical</span>
+                        <span class="menu-tag">Green Tea</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SPECIALS -->
+    <div class="menu-category-title reveal" style="margin-top:56px;">⭐ Captain's Specials</div>
+    <div class="menu-grid">
+
+        <div class="menu-card reveal" data-tags="premium bestseller sundae">
+            <div class="menu-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?auto=format&fit=crop&w=600&q=80" class="menu-card-img" alt="Captain's Combo">
+                <span class="menu-card-badge" style="background:var(--green);">Bundle Deal</span>
+            </div>
+            <div class="menu-card-body">
+                <h3>Captain's Combo</h3>
+                <p>One sundae of your choice + any fruit tea. The ultimate CHAJOY experience at an unbeatable price.</p>
+                <div class="menu-card-footer">
+                    <span class="menu-price">৳380</span>
+                    <div class="menu-tags">
+                        <span class="menu-tag">Save ৳70</span>
+                        <span class="menu-tag">Bundle</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-card reveal" data-tags="premium eggless">
+            <div class="menu-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1587563974553-b9c648a1c403?auto=format&fit=crop&w=600&q=80" class="menu-card-img" alt="Taro Milk Tea">
+            </div>
+            <div class="menu-card-body">
+                <h3>Taro Milk Tea</h3>
+                <p>Velvety taro with creamy milk tea base — earthy, sweet, and beautifully purple.</p>
+                <div class="menu-card-footer">
+                    <span class="menu-price">৳240</span>
+                    <div class="menu-tags">
+                        <span class="menu-tag">Taro</span>
+                        <span class="menu-tag">Eggless</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- OFFERS CALLOUT -->
+    <div style="background: linear-gradient(135deg, var(--ink), #2a2a1a); border-radius: var(--radius); padding: 50px; text-align: center; margin-top: 60px; color: white; position: relative; overflow: hidden;" class="reveal">
+        <div style="position:absolute; top:-40px; right:-40px; width:200px; height:200px; border-radius:50%; background:rgba(125,184,46,0.1);"></div>
+        <span class="section-label" style="color:var(--green-light);">Limited Time</span>
+        <h2 style="font-family:'Fraunces',serif; font-size:2.2rem; margin:10px 0 12px; letter-spacing:-1px;">Student Special 🎓</h2>
+        <p style="opacity:0.8; margin-bottom:28px;">Show your student ID at any branch and get <strong style="color:var(--yellow);">15% off</strong> your entire order. Every day, all day.</p>
+        <a href="locations.html" class="btn-primary">Find a Branch →</a>
+    </div>
+
+    <div style="height:40px;"></div>
+</div>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <img src="image_8c6588.jpg" alt="CHAJOY">
+            <h3>CHAJOY</h3>
+            <p>Scoop Joy, Sip Cha. Dhaka's finest premium ice cream & tea.</p>
+            <div class="footer-socials" style="margin-top:24px;">
+                <a href="https://facebook.com/chajoybd" target="_blank">Facebook</a>
+                <a href="https://instagram.com/chajoybd" target="_blank">Instagram</a>
+            </div>
+        </div>
+        <div class="footer-col">
+            <h4>Navigate</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="locations.html">Locations</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <ul>
+                <li><a href="tel:01713913227">01713-913227</a></li>
+                <li><a href="mailto:hello@chajoybd.com">hello@chajoybd.com</a></li>
+                <li><a href="https://wa.me/8801713913227" target="_blank">WhatsApp Order</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 CHAJOY Bangladesh.</span>
+        <span>Made with 🐧 in Dhaka</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
